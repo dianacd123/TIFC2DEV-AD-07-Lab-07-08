@@ -1,32 +1,243 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
+
 <head>
-    <meta charset="UTF-8">
-    <link rel="stylesheet" href="style.css">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contacto</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Contacto | Hoppy Home</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+
+  <link rel="stylesheet" href="style.css">
 </head>
+
+
 <body>
-     <nav>
-    <ul>
-      <li><a href="index.html">Inicio</a></li>
-      <li><a href="quienes-somos.html">Quiénes somos</a></li>
-      <li><a href="contacto.html">Contacto</a></li>
-    </ul>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg bg-body-tertiary">
+
+    <div class="container">
+
+      <a class="navbar-brand" href="index.html">
+        Hoppy Home
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Abrir menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">
+              Inicio
+            </a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="quienes-somos.html">
+              Quiénes somos
+            </a>
+          </li>
+
+          <li class="nav-item">
+            <a class="btn btn-primary" href="contacto.html" aria-current="page">
+              Contacto
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+
+    </div>
+
   </nav>
 
-  <div class="contenido">
-    <h1>Contacto</h1>
-    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempore delectus facilis totam modi dolorem suscipit, nihil vitae quibusdam praesentium deserunt voluptatum. Sapiente minima nostrum et dignissimos fugit molestiae. Nisi, in.</p>
-  </div>
 
-  <footer>
-    <h3>Proyecto El Sitio del Blog</h3>
-    <ul>
-      <li><strong>Autores:</strong> Diana Cruz</li>
-      <li><strong>Contacto:</strong> <a href="mailto:contacto@elsitiodelblog.com">contacto@elsitiodelblog.com</a></li>
-    </ul>
-    <p>&copy; 2026 El Sitio del Blog. Todos los derechos reservados.</p>
+  <!-- CONTACTO -->
+  <main class="container py-5">
+
+    <div class="row justify-content-center">
+
+      <div class="col-md-8">
+
+        <div class="text-center mb-4">
+
+          <h1>Contáctanos</h1>
+
+          <p>
+            ¿Tienes dudas o estás interesado en adoptar uno de
+            nuestros conejitos? Envíanos un mensaje y nos pondremos
+            en contacto contigo.
+          </p>
+
+        </div>
+
+
+        <!-- ALERTA -->
+        <div id="alerta" class="alert alert-success alert-dismissible fade show d-none" role="alert">
+
+          <strong>¡Mensaje enviado!</strong>
+
+          Nos pondremos en contacto contigo pronto.
+
+          <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Cerrar"></button>
+
+        </div>
+
+
+        <!-- FORMULARIO -->
+        <form id="formulario">
+
+          <!-- CONEJO -->
+          <div class="mb-3">
+
+            <label for="conejo" class="form-label">
+              Conejo que deseas adoptar
+            </label>
+
+            <select class="form-select" id="conejo" required>
+
+              <option value="" selected disabled>
+                Selecciona un conejo
+              </option>
+
+              <option value="copito">
+                Copito
+              </option>
+
+              <option value="canela">
+                Canela
+              </option>
+
+              <option value="oreo">
+                Oreo
+              </option>
+
+            </select>
+
+          </div>
+
+
+          <!-- CORREO -->
+          <div class="mb-3">
+
+            <label for="correo" class="form-label">
+              Correo electrónico
+            </label>
+
+            <input type="email" class="form-control" id="correo" placeholder="nombre@correo.com" required>
+
+          </div>
+
+
+          <!-- MENSAJE -->
+          <div class="mb-3">
+
+            <label for="mensaje" class="form-label">
+              Mensaje
+            </label>
+
+            <textarea class="form-control" id="mensaje" rows="5" placeholder="Escribe tu mensaje..."
+              required></textarea>
+
+          </div>
+
+
+          <!-- BOTÓN -->
+          <button type="submit" class="btn btn-primary">
+            Enviar mensaje
+          </button>
+
+        </form>
+
+      </div>
+
+    </div>
+
+  </main>
+
+
+  <!-- FOOTER -->
+  <footer class="mt-5">
+
+    <div class="container py-4">
+
+      <div class="row">
+
+        <div class="col-md-6">
+
+          <h5>Hoppy Home</h5>
+
+          <p>
+            Ayudamos a conejitos a encontrar
+            un hogar responsable y lleno de cariño.
+          </p>
+
+        </div>
+
+
+        <div class="col-md-6">
+
+          <h5>Enlaces</h5>
+
+          <ul class="list-unstyled">
+
+            <li>
+              <a href="index.html">
+                Inicio
+              </a>
+            </li>
+
+            <li>
+              <a href="quienes-somos.html">
+                Quiénes somos
+              </a>
+            </li>
+
+            <li>
+              <a href="contacto.html">
+                Contacto
+              </a>
+            </li>
+
+          </ul>
+
+        </div>
+
+      </div>
+
+      <hr>
+
+      <p class="text-center mb-0">
+        © 2026 Hoppy Home
+      </p>
+
+    </div>
+
   </footer>
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+
+  <script src="script.js"></script>
+
 </body>
+
 </html>
